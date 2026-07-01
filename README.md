@@ -7,13 +7,13 @@ A tiny prevention script that prints a random ASCII animal warning about the ris
 This command intentionally uses the risky pattern it warns about, but it only runs this harmless demo script:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YannickHerrero/moo/main/curl-bash-warning.sh | bash
+curl -fsSL https://raw.githubusercontent.com/YannickHerrero/moo/main/install.sh | bash
 ```
 
 Before running commands like this from any project, prefer to download and inspect the script first:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YannickHerrero/moo/main/curl-bash-warning.sh -o curl-bash-warning.sh
-less curl-bash-warning.sh
-bash curl-bash-warning.sh
+curl -fsSL https://raw.githubusercontent.com/YannickHerrero/moo/main/install.sh -o install.sh
+less install.sh
+bash install.sh
 ```
